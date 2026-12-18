@@ -1,0 +1,16 @@
+# 本页仅供链接分享，不希望被搜索引擎收录
+# 简历页含手机号 / 邮箱等联系方式，统一屏蔽抓取
+
+User-agent: *
+Allow: /
+
+# 根目录简历（中文原路径 + 百分号编码，两种都写以防匹配失败）
+Disallow: /简历_SaaS云版.html
+Disallow: /%E7%AE%80%E5%8E%86_SaaS%E4%BA%91%E7%89%88.html
+Disallow: /简历_主机厂版.html
+Disallow: /%E7%AE%80%E5%8E%86_%E4%B8%BB%E6%9C%BA%E5%8E%82%E7%89%88.html
+Disallow: /简历_融资租赁版.html
+Disallow: /%E7%AE%80%E5%8E%86_%E8%9E%8D%E8%B5%84%E7%A7%9F%E8%B5%81%E7%89%88.html
+
+# 合集内 13 个风格的简历页
+Disallow: /collection/
